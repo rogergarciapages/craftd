@@ -1,26 +1,100 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #FFFFFF;
+  --foreground: #111111;
+  
+  --color-surface: #F4F4F4;
+  --color-border: #E0E0E0;
+  --color-text-primary: #111111;
+  --color-text-secondary: #555555;
+  --color-accent: #F5A623;
+  --color-accent-dark: #D4891A;
+  --color-black: #1A1A1A;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --color-surface: var(--color-surface);
+  --color-border: var(--color-border);
+  --color-text-primary: var(--color-text-primary);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-accent: var(--color-accent);
+  --color-accent-dark: var(--color-accent-dark);
+  --color-black: var(--color-black);
+  
+  --font-sans: var(--font-inter), Inter, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --radius-md: 4px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-2xl: 20px;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  letter-spacing: -0.01em;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4 {
+  letter-spacing: -0.04em;
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--color-text-primary);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+  letter-spacing: -0.02em;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-black text-white font-bold px-7 py-3 rounded-md transition-all duration-200 ease-in-out hover:bg-zinc-800 active:scale-[0.97] focus:ring-2 focus:ring-zinc-400 focus:ring-offset-2 outline-none tracking-tight;
+  }
+}
+
+@layer utilities {
+  .text-display {
+    @apply text-8xl sm:text-9xl font-black tracking-[-0.08em] leading-[0.8];
+  }
+  .text-step-title {
+    font-size: 4.5rem;
+    font-weight: 900;
+    letter-spacing: 0.08em !important;
+    line-height: 0.85;
+    color: var(--color-text-primary);
+    text-transform: none !important;
+  }
+  @media (min-width: 640px) {
+    .text-step-title {
+      font-size: 6rem;
+    }
+  }
+  .text-field-label {
+    @apply text-3xl sm:text-4xl font-black tracking-[-0.05em] leading-[1] text-text-primary;
+  }
+  .text-label {
+    @apply text-[11px] font-black uppercase tracking-[0.3em] text-text-secondary opacity-60;
+  }
+  .text-paragraph {
+    @apply text-xl text-text-secondary leading-tight font-medium tracking-tight;
+  }
+  
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-border rounded-full hover:bg-zinc-300 transition-colors;
+  }
 }

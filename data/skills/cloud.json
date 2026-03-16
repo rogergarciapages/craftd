@@ -1,0 +1,41 @@
+{
+  "category": "Cloud & DevOps",
+  "slug": "cloud",
+  "skills": [
+    {
+      "slug": "aws",
+      "name": "AWS",
+      "description": "Comprehensive, evolving cloud computing platform provided by Amazon.",
+      "icon": "cloud",
+      "aliases": ["amazon web services"]
+    },
+    {
+      "slug": "aws-lambda",
+      "name": "AWS Lambda",
+      "description": "Event-driven, serverless computing platform provided by Amazon.",
+      "icon": "zap",
+      "parent": "aws"
+    },
+    {
+      "slug": "docker",
+      "name": "Docker",
+      "description": "Set of platform as a service products that use OS-level virtualization to deliver software in packages called containers.",
+      "icon": "container",
+      "aliases": ["containers"]
+    },
+    {
+      "slug": "kubernetes",
+      "name": "Kubernetes",
+      "description": "Open-source container orchestration system for automating software deployment, scaling, and management.",
+      "icon": "anchor",
+      "aliases": ["k8s"]
+    },
+    {
+      "slug": "terraform",
+      "name": "Terraform",
+      "description": "Open-source infrastructure as code software tool created by HashiCorp.",
+      "icon": "layers",
+      "aliases": ["iac"]
+    }
+  ]
+}

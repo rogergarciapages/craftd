@@ -1,0 +1,33 @@
+{
+  "category": "Design & Creative",
+  "slug": "design",
+  "skills": [
+    {
+      "slug": "figma",
+      "name": "Figma",
+      "description": "Collaborative interface design tool.",
+      "icon": "figma",
+      "aliases": ["ui design"]
+    },
+    {
+      "slug": "framer",
+      "name": "Framer",
+      "description": "Interactive design and prototyping tool.",
+      "icon": "box"
+    },
+    {
+      "slug": "adobe-premiere",
+      "name": "Adobe Premiere Pro",
+      "description": "Timeline-based video editing software application developed by Adobe Inc.",
+      "icon": "video",
+      "aliases": ["video editing"]
+    },
+    {
+      "slug": "after-effects",
+      "name": "Adobe After Effects",
+      "description": "Digital visual effects, motion graphics, and compositing application.",
+      "icon": "film",
+      "aliases": ["motion graphics"]
+    }
+  ]
+}

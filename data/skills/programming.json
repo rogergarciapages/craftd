@@ -1,0 +1,41 @@
+{
+  "category": "Programming & Development",
+  "slug": "programming",
+  "skills": [
+    {
+      "slug": "typescript",
+      "name": "TypeScript",
+      "description": "Superset of JavaScript that adds static types.",
+      "icon": "code-2",
+      "aliases": ["ts"]
+    },
+    {
+      "slug": "javascript",
+      "name": "JavaScript",
+      "description": "High-level, often just-in-time compiled language that conforms to the ECMAScript specification.",
+      "icon": "code",
+      "aliases": ["js"]
+    },
+    {
+      "slug": "python",
+      "name": "Python",
+      "description": "Interpreted high-level general-purpose programming language.",
+      "icon": "terminal",
+      "aliases": ["py"]
+    },
+    {
+      "slug": "rust",
+      "name": "Rust",
+      "description": "Multi-paradigm, high-level, general-purpose programming language designed for performance and safety.",
+      "icon": "cpu",
+      "aliases": ["rs"]
+    },
+    {
+      "slug": "go",
+      "name": "Go",
+      "description": "Statically typed, compiled programming language designed at Google.",
+      "icon": "box",
+      "aliases": ["golang"]
+    }
+  ]
+}

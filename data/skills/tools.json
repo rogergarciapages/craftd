@@ -1,0 +1,40 @@
+{
+  "category": "Tools & Platform Administration",
+  "slug": "tools",
+  "skills": [
+    {
+      "slug": "jira",
+      "name": "Jira",
+      "description": "Proprietary issue tracking product developed by Atlassian that allows bug tracking and agile project management.",
+      "icon": "settings",
+      "aliases": ["atlassian jira"]
+    },
+    {
+      "slug": "jira-scriptrunner",
+      "name": "Jira ScriptRunner",
+      "description": "Powerful automation and customization tool for Jira using Groovy.",
+      "icon": "scroll",
+      "parent": "jira"
+    },
+    {
+      "slug": "salesforce",
+      "name": "Salesforce",
+      "description": "Cloud-based software company which provides customer relationship management service.",
+      "icon": "database",
+      "aliases": ["crm"]
+    },
+    {
+      "slug": "hubspot",
+      "name": "HubSpot",
+      "description": "Developer and marketer of software products for inbound marketing, sales, and customer service.",
+      "icon": "users",
+      "aliases": ["marketing crm"]
+    },
+    {
+      "slug": "notion",
+      "name": "Notion",
+      "description": "Single space where you can think, write, and plan. Capture thoughts, manage projects, or even run an entire company.",
+      "icon": "file-text"
+    }
+  ]
+}
