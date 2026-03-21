@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Craftd ⚡
 
-## Getting Started
+Craftd is a premium, high-performance web application built with a modern, scalable tech stack, designed to provide a rich and fast user experience.
 
-First, run the development server:
+## ✨ Tech Stack
+
+- **Framework**: [Next.js](https://nextjs.org/) (App Directory)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/) & [Framer Motion](https://www.framer.com/motion/) for fluid animations
+- **Database & Auth**: [Supabase](https://supabase.com/)
+- **Payments**: [Stripe](https://stripe.com/)
+- **Email Delivery**: [Resend](https://resend.com/)
+- **Analytics**: [PostHog](https://posthog.com/)
+- **Media Storage**: AWS S3 & CloudFront
+- **AI Integration**: Anthropic Claude API
+
+## 🚀 Getting Started
+
+### 1. Install dependencies
+
+```bash
+npm install
+```
+
+### 2. Set up Environment Variables
+
+Copy the example environment file and populate it with your real service keys:
+
+```bash
+cp .env.example .env
+```
+
+### 3. Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🔒 Security Requirements & Supabase RLS
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+This project utilizes Supabase. Because Supabase provides an API directly accessible by the client, **Row Level Security (RLS) is highly recommended and practically mandatory for production.**
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+By enabling RLS, you ensure that authenticated users can only access or modify their own data, preventing malicious actors from scraping or deleting your database from the client.

@@ -12,6 +12,13 @@ export default function LoginPage() {
 
   const handleOAuthLogin = async (provider: 'google' | 'github') => {
     setIsLoading(provider);
+
+    if (!supabase) {
+      console.error("Supabase client is not initialized.");
+      setIsLoading(null);
+      return;
+    }
+
     const { error } = await supabase.auth.signInWithOAuth({
       provider,
       options: {
