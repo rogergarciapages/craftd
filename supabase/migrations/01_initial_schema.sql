@@ -44,12 +44,12 @@ CREATE TABLE IF NOT EXISTS public.skills (
 CREATE TABLE IF NOT EXISTS public.user_skills (
   id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
   user_id UUID NOT NULL REFERENCES public.profiles(id) ON DELETE CASCADE,
-  skill_id UUID NOT NULL REFERENCES public.skills(id) ON DELETE CASCADE,
-  years NUMERIC(4,1) CHECK (years >= 0 AND years <= 30),
-  level TEXT CHECK (level IN ('beginner', 'intermediate', 'advanced', 'expert')),
+  skill_slug TEXT NOT NULL REFERENCES public.skills(slug) ON DELETE CASCADE,
+  years_experience NUMERIC(4,1) CHECK (years_experience >= 0 AND years_experience <= 30),
+  proficiency_level TEXT CHECK (proficiency_level IN ('beginner', 'intermediate', 'advanced', 'expert')),
   is_primary BOOLEAN DEFAULT FALSE,
   created_at TIMESTAMPTZ DEFAULT NOW(),
-  UNIQUE(user_id, skill_id)
+  UNIQUE(user_id, skill_slug)
 );
 
 -- 4. Projects (Portfolio)
